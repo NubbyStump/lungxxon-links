@@ -1,0 +1,108 @@
+{
+  "tag": "lungxxon-20",
+  "handle": "@lungxxon",
+  "tagline": "Trending finds & gift ideas.",
+  "disclosure": "As an Amazon Associate I earn from qualifying purchases. #ad",
+  "coming_soon": {
+    "kicker": "Coming soon",
+    "title": "Printable holiday gift-list planner"
+  },
+  "sections": [
+    {
+      "id": "he-said-he-doesnt-want-anything",
+      "title": "He said he doesn't want anything",
+      "products": [
+        {
+          "number": 3,
+          "name": "Retro mini Bluetooth speaker",
+          "price": "$15.92",
+          "url": "https://www.amazon.com/dp/B0CYBVV566"
+        },
+        {
+          "number": 2,
+          "name": "Headphone stand + charger",
+          "price": "$19.99",
+          "url": "https://www.amazon.com/dp/B071ZG9GXH"
+        },
+        {
+          "number": 1,
+          "name": "Bourbon gift set with glass",
+          "price": "$21.99",
+          "url": "https://www.amazon.com/dp/B0HHF5CZ5R"
+        }
+      ]
+    },
+    {
+      "id": "stocking-stuffers-under-15",
+      "title": "Stocking stuffers under $15",
+      "products": [
+        {
+          "number": 5,
+          "name": "Crochet 'best mom' desk buddy",
+          "price": "$12.98",
+          "url": "https://www.amazon.com/dp/B0G3NV8XGK"
+        },
+        {
+          "number": 4,
+          "name": "Coffee jar + 60 affirmation cards",
+          "price": "$11.99",
+          "url": "https://www.amazon.com/dp/B0F6SGJJKC"
+        },
+        {
+          "number": 3,
+          "name": "Buildable fidget pen",
+          "price": "$13.59",
+          "url": "https://www.amazon.com/dp/B0D531KWFV"
+        },
+        {
+          "number": 2,
+          "name": "Dad-joke pickle",
+          "price": "$12.99",
+          "url": "https://www.amazon.com/dp/B0CYJWCCDM"
+        },
+        {
+          "number": 1,
+          "name": "Thumbs-up lazy phone stand",
+          "price": "$11.99",
+          "url": "https://www.amazon.com/dp/B0CG8BCP9L"
+        }
+      ]
+    },
+    {
+      "id": "gifts-under-25",
+      "title": "Gifts under $25 (from the reel)",
+      "products": [
+        {
+          "number": 5,
+          "name": "Festive dad-joke advent book",
+          "price": "$14.99",
+          "url": "https://www.amazon.com/dp/B0HD5T1W38"
+        },
+        {
+          "number": 4,
+          "name": "Elf hat with jingle bells",
+          "price": "$9.99",
+          "url": "https://www.amazon.com/dp/B0C4NTFF89"
+        },
+        {
+          "number": 3,
+          "name": "Christmas gift-list planner",
+          "price": "$6.99",
+          "url": "https://www.amazon.com/dp/B0HLG4LDXL"
+        },
+        {
+          "number": 2,
+          "name": "Personalized engraved cutting board",
+          "price": "$19.80",
+          "url": "https://www.amazon.com/dp/B0FWK8TR5S"
+        },
+        {
+          "number": 1,
+          "name": "Holiday glass-cup gift basket",
+          "price": "$22.99",
+          "url": "https://www.amazon.com/dp/B0HJC4DSL4"
+        }
+      ]
+    }
+  ]
+}
